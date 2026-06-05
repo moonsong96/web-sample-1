@@ -1,0 +1,200 @@
+/* FONT */
+
+div, a, button {
+    font-family: Roboto;
+}
+
+.bold {
+    font-weight: 900;
+}
+
+.hero .text, .action .text, .footer .text {
+    color: #f9faf8
+}
+
+.awesome {
+    font-size: 48px;
+}
+
+.logo .text {
+    font-size: 24px;
+}
+
+.random {
+    font-size: 36px;
+}
+
+a, .desc {
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.para, .author {
+    font-size: 36px;
+    color: #1f2937;
+}
+
+.para {
+    font-weight: 300;
+}
+
+.action .title {
+    font-size: 24px;
+    color: #f9faf8;
+}
+
+button {
+    font-size: 20px;
+    font-weight: 300;
+    color: #f9faf8;
+}
+
+/*-----------------------------*/
+/* BACKGROUND */
+
+.hero, .footer {
+    background-color: #1f2937;
+}
+
+.quote {
+    background-color: #e5e7eb;
+}
+
+button, .blue-action{
+    background-color: #3882f6;
+}
+
+.action button {
+    border-color: #f9faf8;
+}
+
+/*-----------------------------*/
+/* DISPLAY */
+
+button {
+    border-radius: 10px;
+    width: 100px;
+    height: 30px;
+    min-width: 100px;
+}
+
+.hero button {
+    border-width: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+.hero img {
+    min-width: 100px;
+}
+
+.info img {
+    border: 5px solid #3882f6;
+    border-radius: 20px;
+}
+
+.container {
+    width: min(1000px, 100% - 40px);
+    margin-inline: auto;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+}
+
+.upper-hero {
+    padding-top: 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    align-items: center;
+}
+
+.logo img {
+    object-fit: contain;
+}
+
+.links {
+    gap: 20px;
+}
+
+.hero .paragraph {
+    padding-block: 50px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero .paragraph .column {
+    flex: 1;
+    gap: 10px;
+}
+
+.hero .paragraph img {
+    display: flex;
+    flex: 1;
+}
+
+.random {
+    text-align: center;
+    padding-block: 20px;
+}
+
+.card-div {
+    justify-content: space-around;
+    gap: 20px;
+    padding: 30px;
+    width: min(800px, 100% - 20px);
+    margin-inline: auto;
+    flex-wrap: wrap;
+}
+
+.card-div .column {
+    align-items: center;
+}
+
+.card-div .column .text {
+    text-align: center;
+    width: 110px;
+}
+
+.quote .container {
+    width: min(800px, 100% - 20px);
+    margin-inline: auto;
+}
+
+.para {
+    padding-block: 40px;
+}
+
+.author {
+    text-align: right;
+    padding-right: 70px;
+    padding-bottom: 30px;
+}
+
+.blue-action {
+    margin-block: 50px;
+    padding: 50px;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 10px;
+    gap: 20px;
+}
+
+.footer .container {
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+}
